@@ -2,7 +2,7 @@
 
 # Shift Four для Potato Please
 
-**[Скачать установщик R2 для Windows x64](https://github.com/danyaloginov1998-cloud/ShiftFour/releases/download/v0.2.4-r2/ShiftFour-Setup-0.2.4-R2.zip)** · [Что изменилось](https://github.com/danyaloginov1998-cloud/ShiftFour/releases/tag/v0.2.4-r2) · [Сообщить об ошибке](https://github.com/danyaloginov1998-cloud/ShiftFour/issues/new)
+**[Скачать установщик R2 для Windows x64](https://github.com/danyaloginov1998-cloud/Potato-Please-ShiftFour/releases/download/v0.2.4-r2/ShiftFour-Setup-0.2.4-R2.zip)** · [Что изменилось](https://github.com/danyaloginov1998-cloud/Potato-Please-ShiftFour/releases/tag/v0.2.4-r2) · [Обсудить мод](https://github.com/danyaloginov1998-cloud/Potato-Please-ShiftFour/discussions) · [Сообщить об ошибке](https://github.com/danyaloginov1998-cloud/Potato-Please-ShiftFour/issues/new)
 
 Неофициальный мод для игры с друзьями. Хозяин может пригласить до трёх гостей и видеть, сколько человек принял Steam и сколько попало в команду.
 
@@ -18,7 +18,7 @@
 
 ## Как начать
 
-1. Закройте игру. Скачайте [ZIP с установщиком](https://github.com/danyaloginov1998-cloud/ShiftFour/releases/download/v0.2.4-r2/ShiftFour-Setup-0.2.4-R2.zip), распакуйте и откройте `ShiftFour-Setup-0.2.4-R2.exe`. Установщик не подписан. Не отключайте защиту Windows.
+1. Закройте игру. Скачайте [ZIP с установщиком](https://github.com/danyaloginov1998-cloud/Potato-Please-ShiftFour/releases/download/v0.2.4-r2/ShiftFour-Setup-0.2.4-R2.zip), распакуйте и откройте `ShiftFour-Setup-0.2.4-R2.exe`. Установщик не подписан. Не отключайте защиту Windows.
 2. Проверьте путь к игре и нажмите **Установить или обновить**. Для проверки расстановки установите одну версию у всех игроков. Если загрузчика нет, установщик скачает его с builds.bepinex.dev и проверит SHA-256.
 3. Запустите игру через Steam. Хозяин открывает **Новую смену** и приглашает друзей по одному. Сравните счётчики перед стартом.
 4. После загрузки по очереди отойдите в разные стороны и проверьте, все ли видят друг друга.
@@ -34,7 +34,7 @@
 - **Одного игрока не видно.** Хозяин нажимает F9 и ждёт несколько секунд. Если не помогло, укажите, кто кого видит и в каком порядке входили гости.
 - **Гости появились в одной точке.** В первые 12 секунд третий и четвёртый клиенты могут один раз отойти вбок, если рядом свободно. После начала движения коррекция прекращается.
 - **Разное состояние кучи картофеля.** В тестовой смене игра сообщала о слишком большом объёме данных. F9 обновляет состав, состояние мира может по-прежнему отличаться.
-- **Вылет при входе или загрузке.** До перезапуска скопируйте только строки `Shift Four` из `BepInEx/LogOutput.log`. Проверьте их на личные данные и приложите к [сообщению об ошибке](https://github.com/danyaloginov1998-cloud/ShiftFour/issues/new) вместе с версией игры, числом игроков и этапом сбоя.
+- **Вылет при входе или загрузке.** До перезапуска скопируйте только строки `Shift Four` из `BepInEx/LogOutput.log`. Проверьте их на личные данные и приложите к [сообщению об ошибке](https://github.com/danyaloginov1998-cloud/Potato-Please-ShiftFour/issues/new) вместе с версией игры, числом игроков и этапом сбоя.
 
 ## Отключение и откат
 
