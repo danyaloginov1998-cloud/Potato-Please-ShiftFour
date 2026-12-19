@@ -1,0 +1,9 @@
+out/
+*.dll
+*.exe
+*.zip
+*.log
+.vs/
+obj/
+bin/
+
